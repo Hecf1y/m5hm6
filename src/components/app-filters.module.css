@@ -1,0 +1,30 @@
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e4e7;
+}
+
+.search {
+  width: 280px;
+}
+
+.category,
+.sort {
+  width: 220px;
+}
+
+.price {
+  width: 140px;
+}
+
+@media (max-width: 768px) {
+  .search,
+  .category,
+  .sort,
+  .price {
+    width: 100%;
+  }
+}

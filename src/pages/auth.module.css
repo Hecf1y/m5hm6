@@ -1,0 +1,16 @@
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.form {
+  width: 360px;
+}
+
+@media (max-width: 480px) {
+  .form {
+    width: 100%;
+  }
+}

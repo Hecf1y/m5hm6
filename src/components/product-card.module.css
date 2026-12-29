@@ -1,0 +1,24 @@
+.card {
+  width: 240px;
+}
+
+.image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: #f7f7f7;
+}
+
+.description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #08060d;
+}

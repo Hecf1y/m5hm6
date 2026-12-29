@@ -1,6 +1,7 @@
 import { Breadcrumb, Layout, theme } from "antd";
 import { Link, Outlet, useMatches } from "react-router-dom";
 import { AppHeader } from "./header";
+import { AppFilters } from "./app-filters";
 
 const { Content, Footer } = Layout;
 
@@ -30,6 +31,9 @@ export function AppLayout() {
 
       <Content style={{ padding: "0 48px" }}>
         <Breadcrumb style={{ margin: "16px 0" }} items={items} />
+
+        <AppFilters />
+
         <div
           style={{
             background: colorBgContainer,
